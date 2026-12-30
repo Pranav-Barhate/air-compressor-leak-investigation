@@ -1,0 +1,10 @@
+# Raw data (too large for GitHub; see README for the download link)
+data/
+
+# Python environment and caches
+.venv/
+__pycache__/
+
+# Editor and notebook working files
+.ipynb_checkpoints/
+.vscode/
