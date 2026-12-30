@@ -85,7 +85,7 @@ flowchart TD
 ## Project structure
 
 ```text
-├── data/                        data.csv goes here (not uploaded)
+├── data/data.csv.gz             compressed dataset (CC BY 4.0)
 ├── output/                      saved charts
 ├── compressor_analysis.ipynb    full analysis with observations
 ├── requirements.txt
@@ -98,7 +98,7 @@ flowchart TD
 Tested with Python 3.14.
 
 1. Clone the repository.
-2. Download the dataset and save the CSV as `data/data.csv`.
+2. The dataset is included as `data/data.csv.gz`; there is no need to unzip it.
 3. Run `pip install -r requirements.txt`.
 4. Open `compressor_analysis.ipynb` and run all cells.
 

@@ -1,5 +1,6 @@
-# Raw data (too large for GitHub; see README for the download link)
-data/
+# Raw CSV is too large for GitHub; only the compressed copy is uploaded
+data/*
+!data/data.csv.gz
 
 # Python environment and caches
 .venv/
